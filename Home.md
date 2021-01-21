@@ -15,8 +15,11 @@ Järjestelmän oletusselaimeksi asetettiin Google Chrome. Asetus tehdään seura
 
 ![Kuva Windowsin Asetus-valikosta](https://github.com/jeguster/OhjelmointiTA/blob/main/Docs/Pictures/Settings.png)
 
-1. Siirry 
+1. Paina Apps-painiketta
+
 ![Kuva Sovellus-valikosta](https://github.com/jeguster/OhjelmointiTA/blob/main/Docs/Pictures/Apps.png)
+
+1. Paina Default apps 2. Vaihda Google Chrome Microsoft Edgen tilalle
 
 ### Sovelluskehitysdokumentointi
 * Github Desktop
