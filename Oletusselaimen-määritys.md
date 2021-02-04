@@ -1,4 +1,3 @@
-# Oletusselaimen määritys
 Järjestelmän oletusselaimeksi asetetaan Google Chrome. Asetus tehdään seuraavalla tavalla:
 
 ![Kuva Windowsin käynnistysvalikosta](https://github.com/jeguster/OhjelmointiTA/blob/main/Docs/Pictures/Start.png)
