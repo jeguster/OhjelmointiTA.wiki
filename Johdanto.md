@@ -1,9 +1,10 @@
 # Ohjelmoijan työasema
 Tässä on ohjelmoijan työaseman dokumentointi. Siinä on kuvattu virtualisoidun sovelluskehitystietokoneen asennus ja konfigurointi.
 Ohjeen seuraaminen edellyttää:
-* Sinulla on pääkäyttäjän (administator) oikeudut koneeseen johon rakennat työasemaa
+* Sinulla on pääkäyttäjän (administrator) oikeudut koneeseen johon rakennat työasemaa
 * Osaat käyttää selainta ja hakukoneita
 * Sinulla on toimiva sähköpostiosoite
+* Sinulla on toimiva Windows 10 asennusmedia käytettävissäsi
 
 ## Työasemaan asennetut ohjelmat
 
