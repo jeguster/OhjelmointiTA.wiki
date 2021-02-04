@@ -1,2 +1,0 @@
-# Asennus ja konfigurointi
-
