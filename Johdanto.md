@@ -1,5 +1,9 @@
 # Ohjelmoijan työasema
-Tässä on ohjelmoijan työaseman dokumentointi. Siinä on kuvattu virtualisoidun sovelluskehitystietokoneen asennus.
+Tässä on ohjelmoijan työaseman dokumentointi. Siinä on kuvattu virtualisoidun sovelluskehitystietokoneen asennus ja konfigurointi.
+Ohjeen seuraaminen edellyttää:
+* Sinulla on pääkäyttäjän (administator) oikeudut koneeseen johon rakennat työasemaa
+* Osaat käyttää selainta ja hakukoneita
+* Sinulla on toimiva sähköpostiosoite
 
 ## Työasemaan asennetut ohjelmat
 
