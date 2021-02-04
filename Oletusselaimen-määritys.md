@@ -2,7 +2,8 @@ Järjestelmän oletusselaimeksi asetetaan Google Chrome. Asetus tehdään seuraa
 
 ![Kuva Windowsin käynnistysvalikosta](https://github.com/jeguster/OhjelmointiTA/blob/main/Docs/Pictures/Start.png)
 
-1. Avaa Käynnistä-valikko 2. Valitse Settings
+1. Avaa Käynnistä-valikko 
+2. Valitse Settings
 
 ![Kuva Windowsin Asetus-valikosta](https://github.com/jeguster/OhjelmointiTA/blob/main/Docs/Pictures/Settings.png)
 
@@ -10,4 +11,5 @@ Järjestelmän oletusselaimeksi asetetaan Google Chrome. Asetus tehdään seuraa
 
 ![Kuva Sovellus-valikosta](https://github.com/jeguster/OhjelmointiTA/blob/main/Docs/Pictures/Apps.png)
 
-1. Paina Default apps 2. Vaihda Google Chrome Microsoft Edgen tilalle
+1. Paina Default apps 
+2. Vaihda Google Chrome Microsoft Edgen tilalle
