@@ -14,5 +14,14 @@ Ohjeen seuraaminen edellyttää että:
 * Firefox
 * Chrome
 
+Sharex
+
 ### Sovelluskehitysdokumentointi
 * Github Desktop
+
+Python
+
+Git Bash
+
+Visual Studio Code
+
